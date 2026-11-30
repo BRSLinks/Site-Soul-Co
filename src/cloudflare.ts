@@ -1,9 +1,13 @@
 import worker from "./worker";
+import { groupPage } from "./grupo";
 
 // The Sites identity header is not a trusted identity on a public Worker.
 export default {
   async fetch(request: Request, env: any) {
     const path = new URL(request.url).pathname;
+    if ((path === "/grupo" || path === "/grupo/") && ["GET", "HEAD"].includes(request.method)) {
+      return groupPage(request);
+    }
     const supabase = !!(env.SUPABASE_URL && env.SUPABASE_PUBLISHABLE_KEY);
     if (!supabase && path === "/api/auth") {
       return Response.json({ admin: false, provider: "cloudflare", signed: false }, {
