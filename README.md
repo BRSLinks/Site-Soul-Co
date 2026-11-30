@@ -1,5 +1,30 @@
 # Soul & Co. Home & Living
 
+## Hospedagem na Cloudflare
+
+O Worker `site-soul-co` usa o D1 existente `soul-co-catalogo`. Imagens, fontes,
+JavaScript e CSS são publicados como Workers Static Assets. A configuração está
+em `cloudflare.config.ts`; o build original para Sites continua disponível.
+
+Requer Node.js 22.15 ou mais recente. Para publicar manualmente:
+
+```sh
+npm ci
+npx cf auth login
+npm run deploy
+```
+
+`npm run build:cloudflare` gera e valida `.cloudflare/output`. A implantação usa
+`cf deploy --prebuilt`. O banco existente não precisa ser reinicializado.
+Em um banco novo, aplique `drizzle/0000_soul.sql` antes do primeiro acesso.
+
+Na Cloudflare, a autenticação original do ChatGPT é desativada: cabeçalhos
+enviados pelo visitante não concedem acesso ao Studio. O painel precisa de
+autenticação própria configurada antes de ser usado. O código também suporta
+Supabase (veja abaixo), mas ativá-lo troca a fonte de dados e exige migração.
+Uploads novos exigem R2 ou o armazenamento Supabase; R2 ainda não está ativado.
+O envio de commits ao GitHub não dispara publicação automática nesta configuração.
+
 React, TypeScript e Tailwind, com renderização dos metadados no servidor. O ambiente Sites usa D1, R2 e identidade da plataforma. O convite de ativação vincula uma única conta autenticada ao Soul Studio. Depois de ativar, acesse /admin com a mesma conta.
 
 ## Supabase

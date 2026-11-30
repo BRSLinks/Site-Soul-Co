@@ -502,6 +502,8 @@ export function Studio() {
             "Carregando…"
           ) : auth.admin ? (
             "Carregando conteúdo…"
+          ) : auth.provider === "cloudflare" ? (
+            <p>O acesso administrativo ainda não foi configurado. Entre em contato com o responsável pelo site.</p>
           ) : (
             <form onSubmit={login}>
               {auth.provider === "supabase" ? (

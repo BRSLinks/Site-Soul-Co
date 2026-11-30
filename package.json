@@ -4,14 +4,19 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "dev": "node preview.mjs"
+    "dev": "node preview.mjs",
+    "build:cloudflare": "node --experimental-strip-types build-cloudflare.mjs",
+    "deploy": "npm run build:cloudflare && node --experimental-strip-types node_modules/cf/bin/cf deploy --prebuilt"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "5.2.6",
+    "@fontsource/inter": "5.2.6",
+    "esbuild": "0.25.9",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "esbuild": "0.25.9",
-    "tailwindcss": "3.4.17",
-    "@fontsource/cormorant-garamond": "5.2.6",
-    "@fontsource/inter": "5.2.6"
+    "tailwindcss": "3.4.17"
+  },
+  "devDependencies": {
+    "cf": "0.15.0"
   }
 }
