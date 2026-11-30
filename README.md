@@ -2,6 +2,8 @@
 
 ## Hospedagem na Cloudflare
 
+Site publicado: https://site-soul-co.soul-co-home-living.workers.dev
+
 O Worker `site-soul-co` usa o D1 existente `soul-co-catalogo`. Imagens, fontes,
 JavaScript e CSS são publicados como Workers Static Assets. A configuração está
 em `cloudflare.config.ts`; o build original para Sites continua disponível.
@@ -15,7 +17,7 @@ npm run deploy
 ```
 
 `npm run build:cloudflare` gera e valida `.cloudflare/output`. A implantação usa
-`cf deploy --prebuilt`. O banco existente não precisa ser reinicializado.
+`cf deploy --prebuilt --mode production`. O banco existente não precisa ser reinicializado.
 Em um banco novo, aplique `drizzle/0000_soul.sql` antes do primeiro acesso.
 
 Na Cloudflare, a autenticação original do ChatGPT é desativada: cabeçalhos
