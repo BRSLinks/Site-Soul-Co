@@ -8,11 +8,11 @@ export function groupPage(request: Request) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ed">
-  <meta name="description" content="Acesse o grupo Soul & Co. no WhatsApp.">
-  <meta property="og:title" content="Soul & Co. | Grupo no WhatsApp">
-  <meta property="og:description" content="Acesse nosso grupo no WhatsApp.">
+  <meta name="description" content="Tenha acesso a todo o catálogo Soul & Co. pelo WhatsApp.">
+  <meta property="og:title" content="Soul & Co. | Tenha acesso a todo o catálogo">
+  <meta property="og:description" content="Tenha acesso a todo o catálogo pelo WhatsApp.">
   <meta property="og:type" content="website">
-  <title>Grupo no WhatsApp | Soul & Co.</title>
+  <title>Tenha acesso a todo o catálogo | Soul & Co.</title>
   <style>
     @font-face{font-family:SoulSerif;src:url('/fonts/serif.woff2') format('woff2');font-display:swap}
     @font-face{font-family:SoulSans;src:url('/fonts/sans.woff2') format('woff2');font-display:swap}
@@ -28,20 +28,20 @@ export function groupPage(request: Request) {
   </style>
 </head>
 <body>
-  <a class="page" href="${href}" aria-label="Abrir o grupo Soul & Co. no WhatsApp" rel="noreferrer">
+  <a class="page" href="${href}" aria-label="Tenha acesso a todo o catálogo pelo WhatsApp" rel="noreferrer">
     <main>
       <div class="brand">Soul &amp; Co.<small>HOME &amp; LIVING</small></div>
       <div class="icon" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 7c0 5 4 9 9 9l1-3-3-1-1 1c-2-1-3-2-4-4l1-1-1-2Z"/></svg></div>
-      <h1>Seu próximo achado<br>está no nosso grupo.</h1>
-      <p id="status">Abrindo o grupo no WhatsApp…</p>
-      <span class="button">ACESSAR O GRUPO <span aria-hidden="true">↗</span></span>
+      <h1>Tenha acesso a<br>todo o catálogo.</h1>
+      <p id="status">Abrindo o WhatsApp…</p>
+      <span class="button">Tenha acesso a todo o catálogo <span aria-hidden="true">↗</span></span>
       <span class="hint">Se não abrir automaticamente,<br>toque no botão ou em qualquer parte da tela.</span>
     </main>
   </a>
   <script>
     const target = ${JSON.stringify(invite)};
     const timer = setTimeout(() => {
-      document.getElementById('status').textContent = 'Toque para acessar o grupo no WhatsApp.';
+      document.getElementById('status').textContent = 'Acesse pelo WhatsApp.';
       window.location.replace(target);
     }, 800);
     window.addEventListener('pagehide', () => clearTimeout(timer), { once: true });
