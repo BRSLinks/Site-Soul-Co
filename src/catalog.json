@@ -1,0 +1,441 @@
+[
+  {
+    "id": "SC-0001",
+    "name": "Estrela do Oceano",
+    "description": "Escultura decorativa inspirada na delicadeza e na beleza da vida marinha.",
+    "url": "https://s.shopee.com.br/BVlKCTz30",
+    "sku": "CGY-BZE-ULX",
+    "parent": "mar",
+    "photo": "7830"
+  },
+  {
+    "id": "SC-0002",
+    "name": "Alma do Mar",
+    "description": "Pingente decorativo com estrela e peixe, inspirado no charme mediterrâneo.",
+    "url": "https://s.shopee.com.br/5qA850KiOa",
+    "sku": "BNR-VWF-SKC",
+    "parent": "mar",
+    "photo": "7835"
+  },
+  {
+    "id": "SC-0003",
+    "name": "Encanto do Mar",
+    "description": "Colar decorativo artesanal em madeira com estrela e inspiração costeira.",
+    "url": "https://s.shopee.com.br/3g5dV50wtX",
+    "sku": "BNS-NSU-SWG",
+    "parent": "mar",
+    "photo": "7836"
+  },
+  {
+    "id": "SC-0004",
+    "name": "Maré Serena",
+    "description": "Escultura de parede em madeira, inspirada no charme náutico e na vida à beira-mar.",
+    "url": "https://s.shopee.com.br/3B9MuT8ijJ",
+    "sku": "CGY-LKM-HQV",
+    "parent": "mar",
+    "photo": "7838"
+  },
+  {
+    "id": "SC-0005",
+    "name": "Pequenos Navegantes",
+    "description": "Duo de barcos decorativos em estilo origami, inspirado na leveza do mar.",
+    "url": "https://s.shopee.com.br/70M5TanmEo",
+    "sku": "CFB-DEL-NJU",
+    "parent": "mar",
+    "photo": "7833"
+  },
+  {
+    "id": "SC-0006",
+    "name": "Brisa do Mar",
+    "description": "Trio de quadros decorativos que traduz a leveza e o encanto da vida à beira-mar.",
+    "url": "https://s.shopee.com.br/8KrT49fsC2",
+    "sku": "BTT-SJM-DCC",
+    "parent": "mar",
+    "photo": "7777(2)"
+  },
+  {
+    "id": "SC-0007",
+    "name": "Cardume do Mar",
+    "description": "Conjunto de 20 peixes decorativos em MDF, inspirado na leveza da vida costeira.",
+    "url": "https://s.shopee.com.br/9Kk0G9ThDf",
+    "sku": "APT-XQX-UGK",
+    "parent": "mar",
+    "photo": "7839"
+  },
+  {
+    "id": "SC-0008",
+    "name": "Essência do Oceano",
+    "description": "Coral decorativo inspirado na beleza e na serenidade do litoral.",
+    "url": "https://s.shopee.com.br/9V3QSalgtR",
+    "sku": "BRM-QLR-RKX",
+    "parent": "mar",
+    "photo": "7824"
+  },
+  {
+    "id": "SC-0009",
+    "name": "Memórias do Mar",
+    "description": "Quarteto de peixes decorativos em madeira com charme vintage e costeiro.",
+    "url": "https://s.shopee.com.br/60TYIJHRkH",
+    "sku": "AAD-HQH-PCL",
+    "parent": "mar",
+    "photo": "7841"
+  },
+  {
+    "id": "SC-0010",
+    "name": "Horizonte Náutico",
+    "description": "Duo de remos decorativos de 130 cm, em branco e azul-marinho.",
+    "url": "https://s.shopee.com.br/qlS8tLU65",
+    "sku": "ABC-DKZ-GFU",
+    "parent": "mar",
+    "photo": "7852"
+  },
+  {
+    "id": "SC-0011",
+    "name": "Maré Azul",
+    "description": "Trio de peixes em madeira com listras azul-marinho, inspirado no charme costeiro.",
+    "url": "https://s.shopee.com.br/1BOIXb9TQC",
+    "sku": "BQM-AMR-PLM",
+    "parent": "mar",
+    "photo": "7853"
+  },
+  {
+    "id": "SC-0012",
+    "name": "Horizonte Sereno",
+    "description": "Duo de quadros minimalistas com mar e gaivotas, moldura e vidro.",
+    "url": "https://s.shopee.com.br/8KrT4oOtmB",
+    "sku": "AEW-KKU-NZC",
+    "parent": "mar",
+    "photo": "7854"
+  },
+  {
+    "id": "SC-0013",
+    "name": "Espírito do Mar",
+    "description": "Conjunto náutico em madeira com prancha e dois remos de inspiração costeira.",
+    "url": "https://s.shopee.com.br/9fMqfMiHKL",
+    "sku": "CFP-BTS-DVV",
+    "parent": "mar",
+    "photo": "7855"
+  },
+  {
+    "id": "SC-0014",
+    "name": "Crepúsculo Prateado",
+    "description": "Kit 4 Porta-Copos em Ágata Roxa Natural com Bordas Prateadas | Arte Mineral",
+    "url": "https://s.shopee.com.br/5fqhuRM41O",
+    "sku": "ADV-MAU-FRD",
+    "parent": "terra",
+    "photo": "7856"
+  },
+  {
+    "id": "peca-7857",
+    "photo": "7857",
+    "parent": "formas",
+    "name": "Bosque Encantado",
+    "description": "Trio de cogumelos decorativos em cerâmica.",
+    "url": "https://s.shopee.com.br/2Vtg9lNAwi",
+    "sku": "BNC-WAL-YNY"
+  },
+  {
+    "id": "peca-7859",
+    "photo": "7859",
+    "parent": "terra",
+    "name": "Aurora Rosé",
+    "description": "Porta-garrafa em ágata rosa com borda dourada.",
+    "url": "https://s.shopee.com.br/5VXGlgClda"
+  },
+  {
+    "id": "peca-7860",
+    "photo": "7860",
+    "parent": "terra",
+    "name": "Eclipse Prateado",
+    "description": "Porta-copos em ágata preta com bordas prateadas.",
+    "url": "https://s.shopee.com.br/6L6Oj5am7X"
+  },
+  {
+    "id": "peca-7861",
+    "photo": "7861",
+    "parent": "terra",
+    "name": "Essência Dourada",
+    "description": "Duo de ágatas naturais com bordas douradas.",
+    "url": "https://s.shopee.com.br/2VtgA51lA4"
+  },
+  {
+    "id": "peca-7862",
+    "photo": "7862",
+    "parent": "terra",
+    "name": "Coração da Terra",
+    "description": "Bandeja de ágata com veios em tons de terra.",
+    "url": "https://s.shopee.com.br/8KrT6pnc4A"
+  },
+  {
+    "id": "peca-7863",
+    "photo": "7863",
+    "parent": "terra",
+    "name": "Alma Cristalina",
+    "description": "Bandeja em ágata com centro translúcido.",
+    "url": "https://s.shopee.com.br/7Kyvv23sbf"
+  },
+  {
+    "id": "peca-7865",
+    "photo": "7865",
+    "parent": "terra",
+    "name": "Aurora Mineral",
+    "description": "Bandeja de ágata com contorno orgânico.",
+    "url": "https://s.shopee.com.br/4B1u9FjRaG"
+  },
+  {
+    "id": "peca-7868",
+    "photo": "7868",
+    "parent": "terra",
+    "name": "Esmeralda Dourada",
+    "description": "Porta-copos em ágata verde com bordas douradas.",
+    "url": "https://s.shopee.com.br/4qHawVXIZO"
+  },
+  {
+    "id": "peca-7870",
+    "photo": "7870",
+    "parent": "terra",
+    "name": "Safira Dourada",
+    "description": "Porta-copos em ágata azul com bordas douradas.",
+    "url": "https://s.shopee.com.br/9Kk0IoBRPF"
+  },
+  {
+    "id": "peca-7871",
+    "photo": "7871",
+    "parent": "terra",
+    "name": "Pérola Dourada",
+    "description": "Bandeja de ágata clara com borda dourada.",
+    "url": "https://s.shopee.com.br/80EciPWu6U"
+  },
+  {
+    "id": "peca-7873",
+    "photo": "7873",
+    "parent": "bandejas",
+    "name": "Círculo de Alma",
+    "description": "Bandeja redonda de madeira.",
+    "url": "https://s.shopee.com.br/9fMqhVyT7B"
+  },
+  {
+    "id": "peca-7874",
+    "photo": "7874",
+    "parent": "bandejas",
+    "name": "Curvas da Terra",
+    "description": "Bandeja de madeira em meia-lua.",
+    "url": "https://s.shopee.com.br/4fyAkMqND3"
+  },
+  {
+    "id": "peca-7876",
+    "photo": "7876",
+    "parent": "bandejas",
+    "name": "Harmonia Orgânica",
+    "description": "Bandeja alongada com dois contornos arredondados.",
+    "url": "https://s.shopee.com.br/3LSn9xgtw2"
+  },
+  {
+    "id": "peca-7878",
+    "photo": "7878",
+    "parent": "bandejas",
+    "name": "Essência Serena",
+    "description": "Bandeja oval de madeira com borda elevada.",
+    "url": "https://s.shopee.com.br/5VXHjyl2nF"
+  },
+  {
+    "id": "peca-7879",
+    "photo": "7879",
+    "parent": "bandejas",
+    "name": "Abraço da Natureza",
+    "description": "Bandeja de madeira em formato de gota.",
+    "url": "https://s.shopee.com.br/4LLKLsSH6P"
+  },
+  {
+    "id": "peca-7880",
+    "photo": "7880",
+    "parent": "bandejas",
+    "name": "Folha Serena",
+    "description": "Bandeja de madeira em forma de folha.",
+    "url": "https://s.shopee.com.br/1qdzNJfS86"
+  },
+  {
+    "id": "peca-7881",
+    "photo": "7881",
+    "parent": "bandejas",
+    "name": "Contornos da Alma",
+    "description": "Bandeja baixa de madeira com curvas suaves.",
+    "url": "https://s.shopee.com.br/2LaFyH77wC"
+  },
+  {
+    "id": "peca-7883",
+    "photo": "7883",
+    "parent": "formas",
+    "name": "Canto da Natureza",
+    "description": "Pássaro de madeira sobre pedestal.",
+    "url": "https://s.shopee.com.br/114sNrOwDq"
+  },
+  {
+    "id": "peca-7884",
+    "photo": "7884",
+    "parent": "formas",
+    "name": "Laços da Savana",
+    "description": "Dupla de elefantes decorativos.",
+    "url": "https://s.shopee.com.br/AUvxhMw12z"
+  },
+  {
+    "id": "peca-7885",
+    "photo": "7885",
+    "parent": "formas",
+    "name": "Elo Natural",
+    "description": "Escultura circular sobre base de madeira.",
+    "url": "https://s.shopee.com.br/6L6OjkBYHc"
+  },
+  {
+    "id": "peca-7887",
+    "photo": "7887",
+    "parent": "formas",
+    "name": "Fios da Alma",
+    "description": "Colar de mesa com contas e franjas.",
+    "url": "https://s.shopee.com.br/2LaFyQCI57"
+  },
+  {
+    "id": "peca-7888",
+    "photo": "7888",
+    "parent": "formas",
+    "name": "Elos da Alma",
+    "description": "Corrente decorativa de madeira.",
+    "url": "https://s.shopee.com.br/3g5dYuJbeo"
+  },
+  {
+    "id": "peca-7889",
+    "photo": "7889",
+    "parent": "formas",
+    "name": "Espírito do Bosque",
+    "description": "Escultura de animal em linhas curvas.",
+    "url": "https://s.shopee.com.br/1CLCCohSQ"
+  },
+  {
+    "id": "peca-7890",
+    "photo": "7890",
+    "parent": "formas",
+    "name": "Abraço de Flores",
+    "description": "Figura sentada com espaço para um arranjo floral.",
+    "url": "https://s.shopee.com.br/6L6OjsLNhj"
+  },
+  {
+    "id": "peca-7891",
+    "photo": "7891",
+    "parent": "formas",
+    "name": "Almas Entrelaçadas",
+    "description": "Escultura de casal abraçado.",
+    "url": "https://s.shopee.com.br/6AmyXbySgc"
+  },
+  {
+    "id": "peca-7892",
+    "photo": "7892",
+    "parent": "formas",
+    "name": "Entre Páginas",
+    "description": "Escultura de figura sentada em leitura.",
+    "url": "https://s.shopee.com.br/3qP3lM6XLC"
+  },
+  {
+    "id": "peca-7894",
+    "photo": "7894",
+    "parent": "formas",
+    "name": "Essência da Terra",
+    "description": "Escultura colorida em pose de meditação.",
+    "url": "https://s.shopee.com.br/1qdzNiDLJp"
+  },
+  {
+    "id": "peca-7896",
+    "photo": "7896",
+    "parent": "luz",
+    "name": "Sol de Âmbar",
+    "description": "Pendente arredondado em fibra trançada.",
+    "url": "https://s.shopee.com.br/3B9MyClXOh"
+  },
+  {
+    "id": "peca-7897",
+    "photo": "7897",
+    "parent": "luz",
+    "name": "Tríade Solar",
+    "description": "Trio de pendentes de trama natural.",
+    "url": "https://s.shopee.com.br/7KyvvtHfWf"
+  },
+  {
+    "id": "peca-7900",
+    "photo": "7900",
+    "parent": "luz",
+    "name": "Horizonte Solar",
+    "description": "Pendente baixo de perfil arredondado.",
+    "url": "https://s.shopee.com.br/qlSBysK6K"
+  },
+  {
+    "id": "peca-7902",
+    "photo": "7902",
+    "parent": "luz",
+    "name": "Trama de Luz",
+    "description": "Pendente de trama aberta e luz quente.",
+    "url": "https://s.shopee.com.br/4VekZRrSzP"
+  },
+  {
+    "id": "peca-7903",
+    "photo": "7903",
+    "parent": "luz",
+    "name": "Gotas de Luz",
+    "description": "Dupla de pendentes alongados.",
+    "url": "https://s.shopee.com.br/4VekZTdK1N"
+  },
+  {
+    "id": "peca-7904",
+    "photo": "7904",
+    "parent": "natural",
+    "name": "Toscana",
+    "description": "Mesa lateral redonda de três pés.",
+    "url": "https://s.shopee.com.br/114sP5yInQ"
+  },
+  {
+    "id": "peca-7905",
+    "photo": "7905",
+    "parent": "natural",
+    "name": "Duo Verona",
+    "description": "Par de mesas laterais redondas de alturas diferentes.",
+    "url": "https://s.shopee.com.br/4qHayAw20f"
+  },
+  {
+    "id": "peca-7906",
+    "photo": "7906",
+    "parent": "natural",
+    "name": "Duo Toscana",
+    "description": "Mesas laterais com tampos orgânicos.",
+    "url": "https://s.shopee.com.br/8VAtKxcWun"
+  },
+  {
+    "id": "peca-7907",
+    "photo": "7907",
+    "parent": "natural",
+    "name": "Atenas",
+    "description": "Mesa de centro redonda com lateral ripada.",
+    "url": "https://s.shopee.com.br/2gD6OIRuWT"
+  },
+  {
+    "id": "peca-7909",
+    "photo": "7909",
+    "parent": "natural",
+    "name": "Toscana",
+    "description": "Buffet de madeira com frente ripada.",
+    "url": "https://s.shopee.com.br/6VPoxNdODR"
+  },
+  {
+    "id": "peca-7910",
+    "photo": "7910",
+    "parent": "luz",
+    "name": "Serenità",
+    "description": "Luminária de piso com cúpula clara.",
+    "url": "https://s.shopee.com.br/1qdzOqGLUx"
+  },
+  {
+    "id": "peca-7911",
+    "photo": "7911",
+    "parent": "natural",
+    "name": "Firenze",
+    "description": "Mesa de jantar redonda com base de três pés.",
+    "url": "https://s.shopee.com.br/6fjF9lRrnQ"
+  }
+]
