@@ -37,7 +37,7 @@ export const popup = {
   description:
     "Descubra uma curadoria especial de decoração, design e aconchego. Receba inspirações, novidades e oportunidades selecionadas diretamente no seu WhatsApp.",
   image: image("woven"),
-  button: "ENTRAR NO GRUPO DO WHATSAPP",
+  button: "Explore o Catálogo de Produtos",
   link: whats,
   delay: 30,
   frequency: "session",
