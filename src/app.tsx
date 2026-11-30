@@ -628,7 +628,7 @@ function Site() {
         setModal("club");
         track("popup_view", c?.id);
       },
-      Math.max(1, Number(pop.delay) || 1) * 1000,
+      Math.max(0, Math.max(1, Number(pop.delay) || 30) * 1000 - performance.now()),
     );
     return () => clearTimeout(t);
   }, [modal, pref]);
